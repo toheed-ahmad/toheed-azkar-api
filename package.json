@@ -1,0 +1,15 @@
+{
+  "name": "toheed-azkar-api",
+  "version": "1.0.0",
+  "description": "مسنون اذکار اور دعاؤں کی REST API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Toheed Ahmed",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}
